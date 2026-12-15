@@ -1,4 +1,5 @@
 # Deskmate
+### created during The Node Fellowship
 
 A read-only macOS desktop widget that merges Notion and Gmail into one glanceable task
 list. Every item is labelled **urgent**, **needs attention** or **handled**, with a short
