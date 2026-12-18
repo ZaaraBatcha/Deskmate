@@ -8,6 +8,11 @@ list. Every item is labelled **urgent**, **needs attention** or **handled**, wit
 reason, and the window stays on top of everything else.
 
 <img src="docs/screenshot.png" alt="Expanded Deskmate window: three columns of tasks on walnut, with the animated window scene above" width="720">
+<img width="365" height="546" alt="image" src="https://github.com/user-attachments/assets/5f8f5d50-46e3-4966-81c6-2b728b01c711" />
+<img width="766" height="692" alt="image" src="https://github.com/user-attachments/assets/d638a755-b002-4a96-9e1a-747e6efc4da5" />
+<img width="103" height="102" alt="image" src="https://github.com/user-attachments/assets/aced8e7c-9510-4661-a080-13043c555841" />
+
+
 
 ## What it does
 
