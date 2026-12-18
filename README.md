@@ -7,12 +7,7 @@ A read-only macOS desktop widget that merges Notion and Gmail into one glanceabl
 list. Every item is labelled **urgent**, **needs attention** or **handled**, with a short
 reason, and the window stays on top of everything else.
 
-<img src="docs/screenshot.png" alt="Expanded Deskmate window: three columns of tasks on walnut, with the animated window scene above" width="720">
 <img width="365" height="546" alt="image" src="https://github.com/user-attachments/assets/5f8f5d50-46e3-4966-81c6-2b728b01c711" />
-<img width="766" height="692" alt="image" src="https://github.com/user-attachments/assets/d638a755-b002-4a96-9e1a-747e6efc4da5" />
-<img width="103" height="102" alt="image" src="https://github.com/user-attachments/assets/aced8e7c-9510-4661-a080-13043c555841" />
-
-
 
 ## What it does
 
@@ -185,3 +180,9 @@ Produces `release/Deskmate-0.1.0-arm64.dmg`, a `.zip` and `release/mac-arm64/Des
 - Fonts: **Madimi One** and **DM Sans**, both SIL Open Font License, bundled via Fontsource.
 - The window, sill, sky, chick and plant are drawn in SVG/CSS — no third-party artwork.
 - Built with Electron, React, Vite, and the Notion, Google and Gemini APIs.
+
+## Image Gallery
+<img src="docs/screenshot.png" alt="Expanded Deskmate window: three columns of tasks on walnut, with the animated window scene above" width="720">
+<img width="766" height="692" alt="image" src="https://github.com/user-attachments/assets/d638a755-b002-4a96-9e1a-747e6efc4da5" />
+<img width="103" height="102" alt="image" src="https://github.com/user-attachments/assets/aced8e7c-9510-4661-a080-13043c555841" />
+
